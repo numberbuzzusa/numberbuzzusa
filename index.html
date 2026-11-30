@@ -556,7 +556,7 @@ button,[role="button"]{min-height:44px}
     <button type="button" data-q="gas prices">Gas prices</button>
     <button type="button" data-q="jobs">Jobs</button>
     <button type="button" data-q="Wordle">Wordle</button>
-    <button type="button" data-q="lucky numbers">Lucky numbers</button>
+    <button type="button" data-q="random numbers">Random numbers</button>
   </div>
 </header>
 <div class="wrap">
@@ -761,11 +761,11 @@ button,[role="button"]{min-height:44px}
     </article>
   </div>
 
-  <!-- Lottery Tools — Tax Calculator + Lucky Numbers -->
+  <!-- Lottery Tools — Tax Calculator + Random Numbers -->
   <div class="section-head" id="lottery-tools">
     <div>
       <h2>Tools &amp; calculators</h2>
-      <p>Five free tools in one place: lottery tax &amp; payouts, lucky numbers, a full ticket checker, road-trip fuel costs and a monthly mortgage payment.</p>
+      <p>Five free tools in one place: lottery tax &amp; payouts, random numbers, a full ticket checker, road-trip fuel costs and a monthly mortgage payment.</p>
     </div>
     <div class="note">Free • Instant<br>No sign-up, nothing saved</div>
   </div>
@@ -830,25 +830,25 @@ button,[role="button"]{min-height:44px}
       <p class="tool-smallprint">Estimate only — not tax advice. Actual tax depends on your full income, deductions and current law. Cash ratios are estimates (Powerball ≈46%, Mega Millions ≈45%). Annuity is paid over 30 years — tax above is the estimate on the full amount; per-year tax is settled each year.</p>
     </article>
 
-    <!-- TOOL 2: Lucky Number Generator -->
+    <!-- TOOL 2: Random Number Generator -->
     <article class="tool-card" aria-labelledby="lucky-title">
-      <h3 id="lucky-title">Lucky Number Generator</h3>
+      <h3 id="lucky-title">Random Number Generator</h3>
       <p class="tool-sub">One tap, one fresh set of numbers — drawn at random from the real game pools, whites sorted low to high.</p>
 
       <span class="tool-label">Game</span>
-      <div class="seg-control" id="lucky-game-seg" role="group" aria-label="Choose game for lucky numbers">
+      <div class="seg-control" id="lucky-game-seg" role="group" aria-label="Choose game for random numbers">
         <button type="button" class="seg-btn active" data-lucky-game="powerball">Powerball</button>
         <button type="button" class="seg-btn" data-lucky-game="mega">Mega Millions</button>
       </div>
 
       <div class="lucky-display" id="lucky-display">
         <div class="lucky-balls" id="lucky-balls">
-          <div class="placeholder" id="lucky-placeholder">Your lucky numbers will appear here.<br>5 white balls + 1 bonus ball, ready to play.</div>
+          <div class="placeholder" id="lucky-placeholder">Your random numbers will appear here.<br>5 white balls + 1 bonus ball, ready to play.</div>
         </div>
         <div class="lucky-meta" id="lucky-meta">Powerball: whites 1–69 • Powerball 1–26</div>
       </div>
 
-      <button type="button" class="big-gen-btn" id="lucky-generate">🎲 Generate My Lucky Numbers</button>
+      <button type="button" class="big-gen-btn" id="lucky-generate">🎲 Generate My Random Numbers</button>
       <button type="button" class="big-gen-btn secondary" id="lucky-again" style="display:none">↻ Generate Again</button>
 
       <p class="tool-smallprint">For fun only — every combination has the same odds. Numbers are generated randomly in your browser; no set is luckier than any other. Play responsibly, 18+ (21+ in some states).</p>
@@ -971,10 +971,10 @@ button,[role="button"]{min-height:44px}
     </article>
   </div>
 
-  <!-- TOOL 5: Lucky Ticket Checker -->
+  <!-- TOOL 5: Ticket Checker -->
   <article class="tool-card wide-tool" aria-labelledby="ltc-title">
-    <h3 id="ltc-title">Lucky Ticket Checker</h3>
-    <p class="tool-sub">The full check: enter your numbers and we compare them against the latest official draw shown on this page — matched balls light up, you see the prize your combination wins, and a just-for-fun Luck Score from the Hot &amp; Cold lists.</p>
+    <h3 id="ltc-title">Ticket Checker</h3>
+    <p class="tool-sub">The full check: enter your numbers and we compare them against the latest official draw shown on this page — matched balls light up, you see the prize your combination wins, and a just-for-fun Number Match Score from the Hot &amp; Cold lists.</p>
 
     <span class="tool-label">Game</span>
     <div class="seg-control" id="ltc-game-seg" role="group" aria-label="Choose game for the ticket check" style="max-width:440px">
@@ -1004,7 +1004,7 @@ button,[role="button"]{min-height:44px}
       <div class="ltc-vs-label" id="ltc-win-label">Winning numbers</div>
       <div class="lucky-balls" id="ltc-win-balls"></div>
       <div class="luck-wrap" id="ltc-luck" style="display:none">
-        <div class="luck-head"><span>🍀 Luck Score — just for fun</span><b id="ltc-luck-pct"></b></div>
+        <div class="luck-head"><span>🍀 Number Match Score — just for fun</span><b id="ltc-luck-pct"></b></div>
         <div class="luck-meter"><i id="ltc-luck-bar" style="width:0%"></i></div>
         <div class="lucky-meta" id="ltc-luck-text" style="text-align:left"></div>
       </div>
@@ -1012,7 +1012,7 @@ button,[role="button"]{min-height:44px}
 
     <div class="check-result" id="ltc-result" role="status"></div>
 
-    <p class="tool-smallprint">Unofficial checker — always verify with your state lottery before discarding a ticket. Mega Millions prizes shown are base prizes: every ticket carries a built-in 2×–10× multiplier drawn with it, so non-jackpot prizes can pay more. Power Play is not included. The Luck Score is entertainment only — hot numbers are no more likely to be drawn than any others.</p>
+    <p class="tool-smallprint">Unofficial checker — always verify with your state lottery before discarding a ticket. Mega Millions prizes shown are base prizes: every ticket carries a built-in 2×–10× multiplier drawn with it, so non-jackpot prizes can pay more. Power Play is not included. The Number Match Score is entertainment only — hot numbers are no more likely to be drawn than any others.</p>
   </article>
 
   <!-- CreatorKit cross-promo -->
@@ -1549,13 +1549,34 @@ button,[role="button"]{min-height:44px}
     </article>
   </div>
 
+  <div class="fun-grid">
+    <article class="fun-card">
+      <h3>Today’s horoscope — all 12 signs</h3>
+      <p class="sub">Sunday, November 29, 2026 — every sign’s reading in one place, the same horoscopes as the picker above. For entertainment only.</p>
+      <ul class="hints">
+        <li><b>♈ Aries (Mar 21 – Apr 19):</b> A money conversation you have been avoiding finally moves today. Say the number out loud — it is smaller than your fear of it.<br>Lucky number: <b>7</b> · Lucky color: <b>Red</b></li>
+        <li><b>♉ Taurus (Apr 20 – May 20):</b> Your patience pays off at work today, but do not lend a friend what you cannot afford to lose. A quiet evening recharges you more than a loud one.<br>Lucky number: <b>4</b> · Lucky color: <b>Green</b></li>
+        <li><b>♊ Gemini (May 21 – Jun 20):</b> Two invitations, one evening. Pick the one with the better food and zero regrets — and put your phone away for the first hour.<br>Lucky number: <b>11</b> · Lucky color: <b>Yellow</b></li>
+        <li><b>♋ Cancer (Jun 21 – Jul 22):</b> Home needs one small fix you have been postponing. Do it before noon and the whole day feels lighter; family news tonight is warmer than expected.<br>Lucky number: <b>2</b> · Lucky color: <b>Silver</b></li>
+        <li><b>♌ Leo (Jul 23 – Aug 22):</b> Someone is quietly impressed by you today. Do not perform — just keep doing exactly what you are doing, and let them come to you.<br>Lucky number: <b>19</b> · Lucky color: <b>Gold</b></li>
+        <li><b>♍ Virgo (Aug 23 – Sep 22):</b> A list will save you today. Make it before your second coffee, not after — by evening you will be glad every box is ticked.<br>Lucky number: <b>6</b> · Lucky color: <b>Navy</b></li>
+        <li><b>♎ Libra (Sep 23 – Oct 22):</b> Say no to one thing today and watch how much room it makes for the thing you actually want. Balance returns by Sunday.<br>Lucky number: <b>9</b> · Lucky color: <b>Pink</b></li>
+        <li><b>♏ Scorpio (Oct 23 – Nov 21):</b> News about money or a shared resource lands today. Read the fine print twice before you celebrate — the detail is where your advantage hides.<br>Lucky number: <b>13</b> · Lucky color: <b>Black</b></li>
+        <li><b>♐ Sagittarius (Nov 22 – Dec 21):</b> A short trip or a long drive clears your head better than a day off would. Take the scenic way back and stop somewhere new.<br>Lucky number: <b>21</b> · Lucky color: <b>Turquoise</b></li>
+        <li><b>♑ Capricorn (Dec 22 – Jan 19):</b> Your steady work is about to be noticed by someone whose opinion actually matters. Keep your receipts — literally and otherwise.<br>Lucky number: <b>10</b> · Lucky color: <b>Brown</b></li>
+        <li><b>♒ Aquarius (Jan 20 – Feb 18):</b> An old friend resurfaces with an odd idea. It is less odd than it sounds — hear them out before you decide.<br>Lucky number: <b>17</b> · Lucky color: <b>Blue</b></li>
+        <li><b>♓ Pisces (Feb 19 – Mar 20):</b> Rest is productive today. A nap beats another hour of scrolling, and your best idea arrives while you are doing nothing at all.<br>Lucky number: <b>3</b> · Lucky color: <b>Sea green</b></li>
+      </ul>
+    </article>
+  </div>
+
   <!-- Jobs -->
   <div class="section-head">
     <div>
       <h2 id="sec-jobs">USA Jobs Today</h2>
       <p>22 fresh openings checked Sunday, November 29, 2026 — warehouse, driving &amp; delivery, retail, remote customer service, healthcare and federal jobs.</p>
     </div>
-    <div class="note">All 22 Apply links<br>verified live today</div>
+    <div class="note">Apply links<br>spot-checked daily</div>
   </div>
 
   <figure class="banner-img">
@@ -1952,7 +1973,7 @@ button,[role="button"]{min-height:44px}
   tickCountdowns();
   setInterval(tickCountdowns, 1000);
 
-  // ===== Lottery Tools: Tax & Cash Payout Calculator + Lucky Numbers =====
+  // ===== Lottery Tools: Tax & Cash Payout Calculator + Random Numbers =====
   function fmtUSD(n){ if(!isFinite(n)) n=0; return '$' + Math.round(n).toLocaleString('en-US'); }
   function parseMoneyText(text){
     if(!text) return null;
@@ -2093,7 +2114,7 @@ button,[role="button"]{min-height:44px}
   if(nycToggle) nycToggle.addEventListener('click', function(){ calcState.nyc = !calcState.nyc; updateCalc(); });
   if(calcJackpotInput) updateCalc();
 
-  // Lucky Number Generator
+  // Random Number Generator
   var luckyState = { game:'powerball' };
   var luckySeg = document.getElementById('lucky-game-seg');
   var luckyBallsEl = document.getElementById('lucky-balls');
@@ -2116,7 +2137,7 @@ button,[role="button"]{min-height:44px}
     var b = document.createElement('span'); b.className='lucky-ball ' + (luckyState.game==='mega' ? 'bonus-mm' : 'bonus-pb'); b.textContent=bonus; b.style.animationDelay='470ms'; b.setAttribute('aria-label', luckyState.game==='mega' ? 'Mega Ball' : 'Powerball'); luckyBallsEl.appendChild(b);
     if(luckyMetaEl) luckyMetaEl.textContent = (luckyState.game==='mega' ? 'Mega Millions' : 'Powerball') + ' • Whites: ' + whites.join(', ') + ' • ' + (luckyState.game==='mega' ? 'Mega Ball: ' : 'Powerball: ') + bonus;
     var again = document.getElementById('lucky-again'); if(again) again.style.display='';
-    var genBtn = document.getElementById('lucky-generate'); if(genBtn) genBtn.textContent='🎲 Generate My Lucky Numbers';
+    var genBtn = document.getElementById('lucky-generate'); if(genBtn) genBtn.textContent='🎲 Generate My Random Numbers';
   }
   if(luckySeg) luckySeg.querySelectorAll('button').forEach(function(btn){ btn.addEventListener('click', function(){ luckyState.game = btn.getAttribute('data-lucky-game'); luckySeg.querySelectorAll('button').forEach(function(x){ x.classList.toggle('active', x===btn); }); if(luckyMetaEl && luckyBallsEl && luckyBallsEl.querySelector('.placeholder')) luckyMetaEl.textContent = luckyMetaText(); else if(luckyMetaEl) luckyMetaEl.textContent = luckyMetaText() + ' — tap Generate for a fresh set for this game.'; }); });
   var luckyGenBtn = document.getElementById('lucky-generate');
@@ -2124,7 +2145,7 @@ button,[role="button"]{min-height:44px}
   var luckyAgainBtn = document.getElementById('lucky-again');
   if(luckyAgainBtn) luckyAgainBtn.addEventListener('click', generateLucky);
 
-  // ===== Tools 3–5: Road Trip Gas Cost + Mortgage Payment + Lucky Ticket Checker =====
+  // ===== Tools 3–5: Road Trip Gas Cost + Mortgage Payment + Ticket Checker =====
   // All three read their starting values from what this page already displays
   // (AAA gas average, the 50-state table, mortgage rates, draw results, hot lists),
   // so they stay correct after each daily refresh.
@@ -2275,7 +2296,7 @@ button,[role="button"]{min-height:44px}
   }); });
   if(mgPrice) updateMg();
 
-  // ---------- Tool 5: Lucky Ticket Checker ----------
+  // ---------- Tool 5: Ticket Checker ----------
   var LTC_CFG = {
     powerball: { whiteMax:69, bonusMax:26, bonusName:'Powerball', gameName:'Powerball', bonusClass:'bonus-pb', ph:'PB' },
     mega: { whiteMax:70, bonusMax:24, bonusName:'Mega Ball', gameName:'Mega Millions', bonusClass:'bonus-mm', ph:'MB' }
@@ -2394,10 +2415,10 @@ button,[role="button"]{min-height:44px}
         ltcResult.textContent = '🎉 You matched ' + matchText + ' in the ' + cfg.gameName + ' draw of ' + draw.date + ' — that combination wins ' + fmtUSD(prize) + (ltc.game==='mega' ? ' (base prize — your ticket\u2019s built-in multiplier can raise it)' : '') + '. Verify with the official lottery.';
       } else {
         ltcResult.className = 'check-result show miss';
-        ltcResult.textContent = 'No prize this draw — you matched ' + matchText + ' in the ' + cfg.gameName + ' draw of ' + draw.date + ', which is below the paying combinations. Try the Lucky Number Generator above for a fresh set.';
+        ltcResult.textContent = 'No prize this draw — you matched ' + matchText + ' in the ' + cfg.gameName + ' draw of ' + draw.date + ', which is below the paying combinations. Try the Random Number Generator above for a fresh set.';
       }
     }
-    // Luck Score — just for fun, from this page's Hot & Cold lists
+    // Number Match Score — just for fun, from this page's Hot & Cold lists
     var hot = readHot(ltc.game);
     var hotHits = sorted.filter(function(v){ return hot.indexOf(v)>-1; });
     var luckWrap = document.getElementById('ltc-luck');
@@ -2517,9 +2538,9 @@ button,[role="button"]{min-height:44px}
     {icon:'🟡', title:'Mega Millions results & jackpot', hint:'Latest winning numbers, next draw and countdown', kw:'mega millions mm lottery lotto results winning numbers jackpot draw mega ball gold ball', sel:'#mm-title', wrap:'.lottery-card'},
     {icon:'🎟️', title:'Check your Powerball ticket', hint:'Type your 5 numbers + Powerball on the Powerball card', kw:'powerball ticket checker check my ticket did i win verify numbers match', sel:'.checker[data-game="powerball"]'},
     {icon:'🎟️', title:'Check your Mega Millions ticket', hint:'Type your 5 numbers + Mega Ball on the Mega Millions card', kw:'mega millions ticket checker check my ticket did i win verify numbers match', sel:'.checker[data-game="mega"]'},
-    {icon:'🎫', title:'Lucky Ticket Checker', hint:'Full check vs the latest draw, prize tier + fun Luck Score', kw:'lucky ticket checker full check prize tier winnings did i win quick pick ticket check', sel:'#ltc-title', wrap:'.tool-card'},
+    {icon:'🎫', title:'Ticket Checker', hint:'Full check vs the latest draw, prize tier + fun Number Match Score', kw:'lucky ticket checker full check prize tier winnings did i win quick pick ticket check', sel:'#ltc-title', wrap:'.tool-card'},
     {icon:'🧮', title:'Lottery Tax & Cash Payout Calculator', hint:'What you actually keep — by state, or 30% outside the US', kw:'tax calculator cash payout lump sum annuity take home keep winnings irs federal state tax jackpot tax how much do i keep after tax', sel:'#calc-title', wrap:'.tool-card'},
-    {icon:'🎲', title:'Lucky Number Generator', hint:'One tap generates a fresh Powerball or Mega Millions set', kw:'lucky numbers generator generate random numbers quick pick pick my numbers lotto numbers fortune', sel:'#lucky-title', wrap:'.tool-card'},
+    {icon:'🎲', title:'Random Number Generator', hint:'One tap generates a fresh Powerball or Mega Millions set', kw:'lucky numbers generator generate random numbers quick pick pick my numbers lotto numbers fortune', sel:'#lucky-title', wrap:'.tool-card'},
     {icon:'🔥', title:'Hot & Cold numbers', hint:'Most- and least-drawn numbers in the last 20 draws', kw:'hot cold numbers frequent overdue statistics stats drawn most least lottery numbers trends', sel:'#sec-hotcold', wrap:'.section-head'},
     {icon:'🥇', title:'Gold price today', hint:'Indicative spot price per troy ounce, dated on the page', kw:'gold price spot ounce metal precious bullion xau sona', label:'Gold — Spot'},
     {icon:'🥈', title:'Silver price today', hint:'Indicative spot price per troy ounce, dated on the page', kw:'silver price spot ounce metal precious bullion xag chandi', label:'Silver — Spot'},
