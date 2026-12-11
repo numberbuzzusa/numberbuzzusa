@@ -162,4 +162,28 @@
     <loc>https://numberbuzzusa.xyz/guides/gas-taxes-by-state.html</loc>
     <lastmod>2026-12-05</lastmod>
   </url>
+  <url>
+    <loc>https://numberbuzzusa.xyz/powerball-results.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://numberbuzzusa.xyz/mega-millions-results.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://numberbuzzusa.xyz/gold-silver-prices.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://numberbuzzusa.xyz/gas-prices.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
