@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5963284443577039" crossorigin="anonymous"></script>
+<meta name="p:domain_verify" content="03708c1adc6d63152422ccf6c6e231a4"/>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2096%2096%27%3E%3Crect%20width%3D%2796%27%20height%3D%2796%27%20rx%3D%2720%27%20fill%3D%27%2316264A%27%2F%3E%3Crect%20x%3D%273%27%20y%3D%273%27%20width%3D%2790%27%20height%3D%2790%27%20rx%3D%2717%27%20fill%3D%27none%27%20stroke%3D%27%23E9B949%27%20stroke-width%3D%274%27%2F%3E%3Ctext%20x%3D%2748%27%20y%3D%2763%27%20font-family%3D%27Arial%2C%20sans-serif%27%20font-size%3D%2736%27%20font-weight%3D%27900%27%20fill%3D%27%23E9B949%27%20text-anchor%3D%27middle%27%3ENB%3C%2Ftext%3E%3C%2Fsvg%3E" />
+<title>How Inflation Is Measured: CPI Explained in Plain English | NumberBuzz USA</title>
+<meta name="description" content="How the Consumer Price Index measures inflation: the basket of goods, shelter&#x27;s big weight, core vs headline, and why your inflation feels different." />
+<link rel="canonical" href="https://numberbuzzusa.xyz/guides/how-inflation-is-measured.html" />
+<style>
+:root{
+  --bg:#F4F1EA; --bg2:#ECE8DD; --card:#FFFFFF; --card2:#FBFAF6; --ink:#131A2A;
+  --muted:#5B657A; --line:#DDD8CB; --navy:#16264A; --navy2:#1E3463;
+  --red:#C1272D; --red-dark:#9E1F24; --gold:#9A7B2E; --gold-bg:#FFF6D8; --gold-ball:#E9B949;
+  --green:#1A7A3D; --green-bg:#E6F4EA; --shadow:0 10px 30px rgba(19,26,42,.08); --radius:18px;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0E1320; --bg2:#121A2E; --card:#1A2338; --card2:#1F2A45; --ink:#EEF0F6;
+    --muted:#9AA3B8; --line:#2A3652; --navy:#0F1B36; --navy2:#16264A;
+    --red:#E04A50; --red-dark:#C1272D; --gold:#D4B04A; --gold-bg:#2A2410;
+    --green:#4ADE80; --green-bg:#12331F; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:var(--navy2);text-decoration:underline;text-underline-offset:3px}
+@media (prefers-color-scheme: dark){a{color:#8FB0FF}}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.wrap{max-width:920px;margin:0 auto;padding:0 18px 48px}
+/* sticky header */
+.site-header{position:sticky;top:0;z-index:60;background:var(--card);border-bottom:1px solid var(--line);box-shadow:0 2px 14px rgba(19,26,42,.07);margin:0 -18px}
+.site-header-inner{max-width:920px;margin:0 auto;padding:10px 18px;display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink)}
+.brand:hover{text-decoration:none}
+.brand-mark{width:42px;height:42px;flex:none;border-radius:12px;background:#16264A;border:2px solid #E9B949;color:#E9B949;display:grid;place-items:center;font-weight:900;font-size:19px;letter-spacing:-.5px}
+.brand-mark.sm{width:30px;height:30px;font-size:13.5px;border-radius:9px;border-width:1.5px}
+.brand-text{display:flex;flex-direction:column}
+.brand-name{font-size:19px;font-weight:900;letter-spacing:-.02em;line-height:1.05;color:var(--ink)}
+.brand-name span{color:var(--gold)}
+.brand-sub{font-size:10.5px;color:var(--muted);font-weight:700;letter-spacing:.07em;text-transform:uppercase;margin-top:2px}
+.main-nav{display:flex;gap:2px;flex-wrap:wrap}
+.main-nav a{font-size:14.5px;font-weight:700;color:var(--ink);text-decoration:none;padding:8px 12px;border-radius:10px}
+.main-nav a:hover{background:var(--bg2);text-decoration:none}
+/* article / content card */
+.subpage{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:32px 30px;box-shadow:var(--shadow);margin:26px 0 10px}
+@media(max-width:640px){.subpage{padding:22px 18px}}
+.subpage .back-link{font-size:14px;font-weight:700}
+.subpage h1{font-size:clamp(28px,5vw,40px);letter-spacing:-.02em;line-height:1.08;margin:14px 0 8px;font-weight:900}
+.subpage .updated{font-size:13px;color:var(--muted);margin:0 0 18px}
+.subpage h2{font-size:20px;margin:28px 0 8px;letter-spacing:-.01em;font-weight:800}
+.subpage h2:first-of-type{margin-top:10px}
+.subpage h3{font-size:16.5px;margin:20px 0 6px;font-weight:800}
+.subpage p,.subpage li{font-size:15.5px;line-height:1.7;color:var(--ink)}
+.subpage p{margin:0 0 12px}
+.subpage ul,.subpage ol{margin:6px 0 14px;padding-left:22px}
+.subpage li{margin-bottom:6px}
+.subpage .muted{color:var(--muted)}
+.subpage table{border-collapse:collapse;width:100%;margin:12px 0 18px;font-size:14.5px}
+.subpage th,.subpage td{border:1px solid var(--line);padding:8px 10px;text-align:left}
+.subpage th{background:var(--card2);font-weight:800}
+.subpage-nav{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:26px;padding-top:18px;border-top:1px solid var(--line)}
+.subpage-nav a{font-size:13.5px;font-weight:700}
+.contact-box{background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:18px;margin:16px 0}
+.contact-box .email-big{font-size:20px;font-weight:900;word-break:break-all}
+.contact-form{display:grid;gap:12px;margin-top:16px;max-width:560px}
+.contact-form label{font-size:12px;letter-spacing:.07em;text-transform:uppercase;font-weight:800;color:var(--muted);display:block;margin-bottom:5px}
+.contact-form input,.contact-form textarea{width:100%;padding:12px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font-size:15px;font-family:inherit}
+.contact-form textarea{min-height:120px;resize:vertical}
+.contact-form button{min-height:48px;padding:0 20px;border-radius:12px;border:0;background:var(--navy);color:#fff;font-weight:800;font-size:15px;cursor:pointer;justify-self:start}
+@media (prefers-color-scheme: dark){.contact-form button{background:#1E3463}}
+/* guide cards (index + related) */
+.guides-hero{padding:30px 0 4px}
+.guides-hero h1{font-size:clamp(30px,5.5vw,44px);letter-spacing:-.025em;line-height:1.05;margin:0 0 10px;font-weight:900}
+.guides-hero p{margin:0;color:var(--muted);font-size:16.5px;line-height:1.6;max-width:640px}
+.cards-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0 8px}
+@media(max-width:700px){.cards-grid{grid-template-columns:1fr}}
+.g-card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:var(--shadow);text-decoration:none;color:var(--ink)}
+.g-card:hover{border-color:var(--gold-ball);text-decoration:none}
+.g-card .g-tag{font-size:11px;letter-spacing:.09em;text-transform:uppercase;font-weight:800;color:var(--red)}
+.g-card h3{margin:8px 0 8px;font-size:17px;line-height:1.3;color:var(--ink)}
+.g-card p{margin:0;color:var(--muted);font-size:14px;line-height:1.6;flex:1}
+.g-card .g-more{margin-top:14px;font-weight:800;font-size:14px;color:var(--navy2)}
+@media (prefers-color-scheme: dark){.g-card .g-more{color:#8FB0FF}}
+.related-head{font-size:20px;font-weight:800;margin:32px 0 2px;letter-spacing:-.01em}
+/* footer */
+footer{margin-top:38px;border-top:1px solid var(--line);padding-top:20px;color:var(--muted);font-size:12.5px;line-height:1.65}
+footer strong{color:var(--ink)}
+.footer-brand{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:14px;color:var(--ink);margin-bottom:6px}
+.footer-brand .footer-tag{color:var(--muted);font-size:13px}
+.footer-nav{display:flex;flex-wrap:wrap;gap:8px 18px;margin:0 0 16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.footer-nav a{font-size:14px;font-weight:700;color:var(--ink);text-decoration:none}
+.footer-nav a:hover{text-decoration:underline;text-underline-offset:3px}
+.copyright{margin-top:14px;font-size:12.5px;color:var(--muted)}
+.small-print{font-size:12.5px;color:var(--muted);line-height:1.6}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site-header"><div class="site-header-inner">
+<a class="brand" href="https://numberbuzzusa.xyz/" aria-label="NumberBuzz USA — home"><span class="brand-mark">NB</span><span class="brand-text"><span class="brand-name">NumberBuzz <span>USA</span></span><span class="brand-sub">Daily numbers, checked fresh</span></span></a>
+<nav class="main-nav" aria-label="Main">
+<a href="https://numberbuzzusa.xyz/">Home</a>
+<a href="https://numberbuzzusa.xyz/guides.html">Guides</a>
+<a href="https://numberbuzzusa.xyz/about.html">About</a>
+<a href="https://numberbuzzusa.xyz/contact.html">Contact</a>
+</nav>
+</div></header>
+<article class="subpage">
+<a class="back-link" href="../index.html">&larr; Back to NumberBuzz USA home</a>
+<h1>How Inflation Is Measured: CPI Explained in Plain English</h1>
+<p class="updated">Money Guide &middot; By the NumberBuzz editor &middot; Updated December 15, 2026</p>
+<p>Every month, a single inflation number makes headlines and moves markets, mortgage rates, and retirement adjustments. That number usually comes from the Consumer Price Index, or CPI. Understanding how it is built explains both why it matters so much and why it sometimes feels nothing like the inflation you experience at the grocery store or gas pump. This article is general information only, not financial advice.</p>
+
+<h2>Who measures inflation, and what the CPI is</h2>
+<p>The CPI is produced by the <strong>Bureau of Labor Statistics</strong>, or BLS, a federal agency within the U.S. Department of Labor. Each month, BLS staff collect prices for tens of thousands of goods and services across the country: food, rent, gasoline, clothing, medical care, airline tickets, and much more. Those prices are combined into an index tracking how the overall cost of a representative set of purchases changes over time.</p>
+<p>The index itself is a level relative to a base period, but what gets reported is the <strong>rate of change</strong>. If the CPI rises from 300 to 309 over a year, inflation was 3 percent. The headline figure is usually the CPI for All Urban Consumers, covering roughly 93 percent of the U.S. population.</p>
+
+<h2>The basket: what is in it, and how much each item counts</h2>
+<p>Inflation is not a simple average of price changes. The BLS builds a <strong>basket</strong> reflecting how households actually spend, based on consumer expenditure surveys. Items people spend more on get bigger weights, so a price jump in something trivial barely registers, while a jump in a major expense moves the whole number.</p>
+<p>The largest component is <strong>shelter</strong>, roughly a third of the index. It includes rent paid by tenants and owners' equivalent rent, an estimate of what homeowners would pay to rent their own homes. Because leases change slowly, shelter inflation in the CPI tends to lag newly signed leases and house prices. Food and energy are also significant, and with shelter they explain most of the month-to-month drama in the headline number. The BLS updates the basket's weights regularly so it keeps reflecting current spending patterns.</p>
+
+<h2>Headline versus core inflation</h2>
+<p>The <strong>headline</strong> CPI includes everything in the basket. <strong>Core</strong> CPI strips out food and energy — not because they do not matter, but because their prices swing wildly with weather, harvests, and geopolitics, hiding the underlying trend. Federal Reserve policymakers watch core measures to judge whether inflation is broadly heating up or cooling down, while households naturally feel the headline version, since nobody can opt out of eating or driving.</p>
+<p>Other measures exist too. The Fed's preferred gauge is the price index for personal consumption expenditures, or PCE, built differently and usually running a bit lower than CPI. When officials cite different inflation numbers, they are often looking at different indexes, not disagreeing about the facts. Our <a href="https://numberbuzzusa.xyz/guides.html">guides page</a> collects more explainers on the numbers behind the headlines.</p>
+
+<h2>Month-on-month versus year-on-year</h2>
+<p>Each release contains two comparisons. The <strong>month-on-month</strong> change shows how prices moved since the previous month and is the freshest signal of where inflation is heading. Because prices have seasonal patterns, such as travel costs rising in summer, the BLS publishes a seasonally adjusted monthly change. A monthly rise of 0.2 percent, repeated for a year, compounds to roughly 2.4 percent annually, which is why economists annualize it to compare with the Fed's 2 percent target.</p>
+<p>The <strong>year-on-year</strong> change compares prices with the same month a year earlier. It smooths seasonal noise and matches how people experience inflation, but it can mislead when unusual months drop in or out of the comparison — so-called base effects. The annual rate can fall simply because a price spike from a year ago left the window, even if current monthly inflation is unchanged. Careful readers look at both figures, and at the recent three- or six-month trend, before drawing conclusions.</p>
+
+<h2>Why your personal inflation rate differs</h2>
+<p>The CPI describes an average urban household, and almost nobody is average. A renter in a city with fast-rising rents, a rural driver with a long commute, a retiree with high medical costs, and a homeowner with a fixed mortgage all live in different inflation worlds. If the things you buy most rise faster than the basket average, your personal inflation is higher than the official rate, and the official number will feel understated. The reverse is equally true.</p>
+<p>Methodological choices add to the gap. When a product improves in quality, statisticians adjust so a higher price for a better phone is not counted entirely as inflation; when consumers switch from beef to chicken because beef got expensive, the basket eventually reflects that substitution. The aim is measuring the cost of maintaining a standard of living, not an unchanging list of items. CPI still matters directly to many households: it helps set Social Security cost-of-living adjustments, some tax thresholds, and payments on inflation-protected bonds, and it influences interest rates and the mortgage rates covered in our guide to <a href="https://numberbuzzusa.xyz/guides/how-mortgage-rates-are-set.html">how mortgage rates are set</a>. Daily numbers are on our <a href="https://numberbuzzusa.xyz/">homepage</a>.</p>
+
+<h2>The bottom line</h2>
+<p>The CPI is the BLS's monthly attempt to capture how the cost of a representative basket of goods and services is changing, with shelter carrying the most weight. Headline inflation includes everything, core removes volatile food and energy to reveal the trend, and month-on-month and year-on-year figures answer different questions. It is an average, so your own inflation will differ, but it remains the yardstick that drives policy, benefits, and markets.</p>
+<p style="margin-top:26px"><a href="../guides.html">&larr; Browse all NumberBuzz guides</a></p>
+</article>
+<footer>
+<div class="footer-brand"><span class="brand-mark sm">NB</span><strong>NumberBuzz USA</strong><span class="footer-tag">&mdash; the numbers America checks every day, by Shahiryar Munir.</span></div>
+<nav class="footer-nav" aria-label="About NumberBuzz USA">
+<a href="../about.html">About Us</a>
+<a href="../contact.html">Contact Us</a>
+<a href="../privacy-policy.html">Privacy Policy</a>
+<a href="../terms.html">Terms of Use</a>
+<a href="../disclaimer.html">Disclaimer</a>
+<a href="../guides.html">Guides</a>
+<a href="../index.html">Home</a>
+</nav>
+<p><strong>Important:</strong> Lottery results on this site are <strong>unofficial</strong>. Always verify winning numbers and prize claims with the official lottery (Powerball / Mega Millions or your state lottery) before discarding a ticket. Metal prices are <strong>indicative spot quotes</strong> per troy ounce and are not a live feed &mdash; dealer buy/sell prices will differ. Gas prices are AAA averages; prices at your local station will vary by state and station. Nothing on this site is financial, investment or tax advice. This site does not sell tickets and is not affiliated with Powerball, Mega Millions, or AAA.</p>
+<p>Play responsibly. You must be 18+ (21+ in some states) to play the lottery. If gambling stops being fun, call or text 1-800-GAMBLER in the US.</p>
+<p class="copyright">&copy; 2026 NumberBuzz USA. All rights reserved.</p>
+</footer>
+</div>
+</body>
+</html>

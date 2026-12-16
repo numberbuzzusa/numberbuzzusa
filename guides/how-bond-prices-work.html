@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5963284443577039" crossorigin="anonymous"></script>
+<meta name="p:domain_verify" content="03708c1adc6d63152422ccf6c6e231a4"/>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2096%2096%27%3E%3Crect%20width%3D%2796%27%20height%3D%2796%27%20rx%3D%2720%27%20fill%3D%27%2316264A%27%2F%3E%3Crect%20x%3D%273%27%20y%3D%273%27%20width%3D%2790%27%20height%3D%2790%27%20rx%3D%2717%27%20fill%3D%27none%27%20stroke%3D%27%23E9B949%27%20stroke-width%3D%274%27%2F%3E%3Ctext%20x%3D%2748%27%20y%3D%2763%27%20font-family%3D%27Arial%2C%20sans-serif%27%20font-size%3D%2736%27%20font-weight%3D%27900%27%20fill%3D%27%23E9B949%27%20text-anchor%3D%27middle%27%3ENB%3C%2Ftext%3E%3C%2Fsvg%3E" />
+<title>How Bond Prices Work: Yields, Interest Rates and the Seesaw Between Them | NumberBuzz USA</title>
+<meta name="description" content="How bond prices and yields work: coupons, face value, why prices fall when rates rise, Treasury benchmarks and duration risk, in plain English." />
+<link rel="canonical" href="https://numberbuzzusa.xyz/guides/how-bond-prices-work.html" />
+<style>
+:root{
+  --bg:#F4F1EA; --bg2:#ECE8DD; --card:#FFFFFF; --card2:#FBFAF6; --ink:#131A2A;
+  --muted:#5B657A; --line:#DDD8CB; --navy:#16264A; --navy2:#1E3463;
+  --red:#C1272D; --red-dark:#9E1F24; --gold:#9A7B2E; --gold-bg:#FFF6D8; --gold-ball:#E9B949;
+  --green:#1A7A3D; --green-bg:#E6F4EA; --shadow:0 10px 30px rgba(19,26,42,.08); --radius:18px;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0E1320; --bg2:#121A2E; --card:#1A2338; --card2:#1F2A45; --ink:#EEF0F6;
+    --muted:#9AA3B8; --line:#2A3652; --navy:#0F1B36; --navy2:#16264A;
+    --red:#E04A50; --red-dark:#C1272D; --gold:#D4B04A; --gold-bg:#2A2410;
+    --green:#4ADE80; --green-bg:#12331F; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:var(--navy2);text-decoration:underline;text-underline-offset:3px}
+@media (prefers-color-scheme: dark){a{color:#8FB0FF}}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.wrap{max-width:920px;margin:0 auto;padding:0 18px 48px}
+/* sticky header */
+.site-header{position:sticky;top:0;z-index:60;background:var(--card);border-bottom:1px solid var(--line);box-shadow:0 2px 14px rgba(19,26,42,.07);margin:0 -18px}
+.site-header-inner{max-width:920px;margin:0 auto;padding:10px 18px;display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink)}
+.brand:hover{text-decoration:none}
+.brand-mark{width:42px;height:42px;flex:none;border-radius:12px;background:#16264A;border:2px solid #E9B949;color:#E9B949;display:grid;place-items:center;font-weight:900;font-size:19px;letter-spacing:-.5px}
+.brand-mark.sm{width:30px;height:30px;font-size:13.5px;border-radius:9px;border-width:1.5px}
+.brand-text{display:flex;flex-direction:column}
+.brand-name{font-size:19px;font-weight:900;letter-spacing:-.02em;line-height:1.05;color:var(--ink)}
+.brand-name span{color:var(--gold)}
+.brand-sub{font-size:10.5px;color:var(--muted);font-weight:700;letter-spacing:.07em;text-transform:uppercase;margin-top:2px}
+.main-nav{display:flex;gap:2px;flex-wrap:wrap}
+.main-nav a{font-size:14.5px;font-weight:700;color:var(--ink);text-decoration:none;padding:8px 12px;border-radius:10px}
+.main-nav a:hover{background:var(--bg2);text-decoration:none}
+/* article / content card */
+.subpage{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:32px 30px;box-shadow:var(--shadow);margin:26px 0 10px}
+@media(max-width:640px){.subpage{padding:22px 18px}}
+.subpage .back-link{font-size:14px;font-weight:700}
+.subpage h1{font-size:clamp(28px,5vw,40px);letter-spacing:-.02em;line-height:1.08;margin:14px 0 8px;font-weight:900}
+.subpage .updated{font-size:13px;color:var(--muted);margin:0 0 18px}
+.subpage h2{font-size:20px;margin:28px 0 8px;letter-spacing:-.01em;font-weight:800}
+.subpage h2:first-of-type{margin-top:10px}
+.subpage h3{font-size:16.5px;margin:20px 0 6px;font-weight:800}
+.subpage p,.subpage li{font-size:15.5px;line-height:1.7;color:var(--ink)}
+.subpage p{margin:0 0 12px}
+.subpage ul,.subpage ol{margin:6px 0 14px;padding-left:22px}
+.subpage li{margin-bottom:6px}
+.subpage .muted{color:var(--muted)}
+.subpage table{border-collapse:collapse;width:100%;margin:12px 0 18px;font-size:14.5px}
+.subpage th,.subpage td{border:1px solid var(--line);padding:8px 10px;text-align:left}
+.subpage th{background:var(--card2);font-weight:800}
+.subpage-nav{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:26px;padding-top:18px;border-top:1px solid var(--line)}
+.subpage-nav a{font-size:13.5px;font-weight:700}
+.contact-box{background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:18px;margin:16px 0}
+.contact-box .email-big{font-size:20px;font-weight:900;word-break:break-all}
+.contact-form{display:grid;gap:12px;margin-top:16px;max-width:560px}
+.contact-form label{font-size:12px;letter-spacing:.07em;text-transform:uppercase;font-weight:800;color:var(--muted);display:block;margin-bottom:5px}
+.contact-form input,.contact-form textarea{width:100%;padding:12px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font-size:15px;font-family:inherit}
+.contact-form textarea{min-height:120px;resize:vertical}
+.contact-form button{min-height:48px;padding:0 20px;border-radius:12px;border:0;background:var(--navy);color:#fff;font-weight:800;font-size:15px;cursor:pointer;justify-self:start}
+@media (prefers-color-scheme: dark){.contact-form button{background:#1E3463}}
+/* guide cards (index + related) */
+.guides-hero{padding:30px 0 4px}
+.guides-hero h1{font-size:clamp(30px,5.5vw,44px);letter-spacing:-.025em;line-height:1.05;margin:0 0 10px;font-weight:900}
+.guides-hero p{margin:0;color:var(--muted);font-size:16.5px;line-height:1.6;max-width:640px}
+.cards-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0 8px}
+@media(max-width:700px){.cards-grid{grid-template-columns:1fr}}
+.g-card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:var(--shadow);text-decoration:none;color:var(--ink)}
+.g-card:hover{border-color:var(--gold-ball);text-decoration:none}
+.g-card .g-tag{font-size:11px;letter-spacing:.09em;text-transform:uppercase;font-weight:800;color:var(--red)}
+.g-card h3{margin:8px 0 8px;font-size:17px;line-height:1.3;color:var(--ink)}
+.g-card p{margin:0;color:var(--muted);font-size:14px;line-height:1.6;flex:1}
+.g-card .g-more{margin-top:14px;font-weight:800;font-size:14px;color:var(--navy2)}
+@media (prefers-color-scheme: dark){.g-card .g-more{color:#8FB0FF}}
+.related-head{font-size:20px;font-weight:800;margin:32px 0 2px;letter-spacing:-.01em}
+/* footer */
+footer{margin-top:38px;border-top:1px solid var(--line);padding-top:20px;color:var(--muted);font-size:12.5px;line-height:1.65}
+footer strong{color:var(--ink)}
+.footer-brand{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:14px;color:var(--ink);margin-bottom:6px}
+.footer-brand .footer-tag{color:var(--muted);font-size:13px}
+.footer-nav{display:flex;flex-wrap:wrap;gap:8px 18px;margin:0 0 16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.footer-nav a{font-size:14px;font-weight:700;color:var(--ink);text-decoration:none}
+.footer-nav a:hover{text-decoration:underline;text-underline-offset:3px}
+.copyright{margin-top:14px;font-size:12.5px;color:var(--muted)}
+.small-print{font-size:12.5px;color:var(--muted);line-height:1.6}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site-header"><div class="site-header-inner">
+<a class="brand" href="https://numberbuzzusa.xyz/" aria-label="NumberBuzz USA — home"><span class="brand-mark">NB</span><span class="brand-text"><span class="brand-name">NumberBuzz <span>USA</span></span><span class="brand-sub">Daily numbers, checked fresh</span></span></a>
+<nav class="main-nav" aria-label="Main">
+<a href="https://numberbuzzusa.xyz/">Home</a>
+<a href="https://numberbuzzusa.xyz/guides.html">Guides</a>
+<a href="https://numberbuzzusa.xyz/about.html">About</a>
+<a href="https://numberbuzzusa.xyz/contact.html">Contact</a>
+</nav>
+</div></header>
+<article class="subpage">
+<a class="back-link" href="../index.html">&larr; Back to NumberBuzz USA home</a>
+<h1>How Bond Prices Work: Yields, Interest Rates and the Seesaw Between Them</h1>
+<p class="updated">Markets Guide &middot; By the NumberBuzz editor &middot; Updated December 15, 2026</p>
+<p>Bonds are often described as the calm, boring part of investing — until their prices fall and surprise everyone who thought "safe" meant "cannot lose value." Understanding bonds comes down to one elegant mechanism: bond prices and interest rates move in opposite directions, like two ends of a seesaw. This article is general information, not financial advice. If you want the stock-market side of the picture first, see our guide to <a href="https://numberbuzzusa.xyz/guides/dow-sp500-nasdaq-explained.html">the Dow, S&amp;P 500, and Nasdaq explained</a>.</p>
+
+<h2>The basic anatomy of a bond</h2>
+<p>A bond is a loan. When you buy one, you lend money to a government, a city, or a company, and in return the borrower promises two things: regular interest payments and your principal back at a set date. Four terms describe almost everything about an individual bond:</p>
+<ul>
+<li><strong>Face value (par value)</strong> — the amount repaid at the end, commonly $1,000 per bond for corporate issues. Prices are quoted as a percentage of face value, so a price of 98 means $980 for a $1,000 bond.</li>
+<li><strong>Coupon</strong> — the fixed annual interest rate, paid usually twice a year. A 4% coupon on a $1,000 bond pays $40 a year, $20 every six months, regardless of what happens to market prices.</li>
+<li><strong>Maturity</strong> — the date the loan ends and face value is repaid. Maturities range from a few months for Treasury bills to 30 years for long-term Treasury bonds.</li>
+<li><strong>Yield</strong> — the return you actually earn given the price you paid. Yield, not coupon, is the number that lets you compare bonds fairly.</li>
+</ul>
+<p>US Treasury securities — bills, notes, and bonds issued by the federal government — are considered among the safest borrowers in the world, so their yields act as a benchmark. The <strong>10-year Treasury yield</strong> is watched especially closely: mortgage rates, corporate borrowing costs, and even stock valuations take cues from it. Our guide on <a href="https://numberbuzzusa.xyz/guides/how-mortgage-rates-are-set.html">how mortgage rates are set</a> shows that connection in action.</p>
+
+<h2>The seesaw: why prices and yields move in opposite directions</h2>
+<p>Imagine you own a bond paying a 3% coupon, and then market interest rates rise, so newly issued bonds pay 5%. No buyer will pay full price for your 3% bond when a 5% bond is available for the same money. To compete, your bond's price must fall until its effective return — its yield — matches the market. The coupon never changes; the price does all the adjusting.</p>
+<p>The reverse works too. If rates fall to 2%, your older 3% bond becomes attractive, buyers bid its price above face value, and its yield sinks toward 2%. This inverse relationship is the single most important idea in bond investing: <strong>when interest rates rise, existing bond prices fall; when rates fall, existing bond prices rise</strong>.</p>
+<p>Note what does not change: hold an individual bond to maturity and, barring default, you receive every coupon and full face value, whatever the price did in between. Swings become real gains or losses only if you sell early — or own a bond fund.</p>
+
+<h2>Duration: how sensitive a bond is to rate changes</h2>
+<p>Not all bonds react equally. A bond maturing in six months barely moves when rates change, because you get your money back soon and can reinvest at the new rate. A 30-year bond, by contrast, locks in its coupon for decades, so its price swings much more. The measure of this sensitivity is called <strong>duration</strong>, expressed in years. As a rough rule, a bond or fund with a duration of 6 will fall about 6% in price if market yields rise by one percentage point, and rise about 6% if yields fall by one point.</p>
+<p>Duration is why long-term bonds can be surprisingly volatile despite a safe borrower, while short-term bonds behave more like cash. When the Federal Reserve raises its policy rate, market yields tend to rise and bond prices fall, longest maturities furthest.</p>
+
+<h2>Why bond funds can fall even when bonds are "safe"</h2>
+<p>Most people own bonds through mutual funds or exchange-traded funds rather than individually. A bond fund holds hundreds of bonds and constantly buys new ones as old ones mature, so the fund itself never matures. There is no date on which you are guaranteed face value back. If rates rise, the market value of the fund's holdings drops, and the fund's share price drops with it — even if every bond in the portfolio is a Treasury that will pay in full at maturity.</p>
+<p>This is not a flaw; it is the seesaw operating at portfolio scale. Higher yields eventually help fund investors, because new bonds entering the portfolio pay more, and income rises over time. But in the short run, a year of sharply rising rates can produce a negative return from a bond fund, as many investors learned in 2022. The fund's stated duration tells you roughly how much pain or gain a one-point move in yields would cause.</p>
+<p>Credit quality is the other risk: corporate and municipal bonds pay higher yields than Treasuries because their borrowers might fail to pay. That extra yield is called the spread, and it widens when investors grow nervous.</p>
+
+<h2>The bottom line</h2>
+<p>A bond is a loan with a fixed coupon, a face value, and a maturity date; its price floats so that its yield stays competitive with current interest rates. Rates up, prices down — and the longer the duration, the bigger the swing. Keep that seesaw in mind, watch the 10-year Treasury yield as the market's benchmark, and bond headlines will start to read like plain English. More explainers are waiting in our <a href="https://numberbuzzusa.xyz/guides.html">guides index</a>.</p>
+<p style="margin-top:26px"><a href="../guides.html">&larr; Browse all NumberBuzz guides</a></p>
+</article>
+<footer>
+<div class="footer-brand"><span class="brand-mark sm">NB</span><strong>NumberBuzz USA</strong><span class="footer-tag">&mdash; the numbers America checks every day, by Shahiryar Munir.</span></div>
+<nav class="footer-nav" aria-label="About NumberBuzz USA">
+<a href="../about.html">About Us</a>
+<a href="../contact.html">Contact Us</a>
+<a href="../privacy-policy.html">Privacy Policy</a>
+<a href="../terms.html">Terms of Use</a>
+<a href="../disclaimer.html">Disclaimer</a>
+<a href="../guides.html">Guides</a>
+<a href="../index.html">Home</a>
+</nav>
+<p><strong>Important:</strong> Lottery results on this site are <strong>unofficial</strong>. Always verify winning numbers and prize claims with the official lottery (Powerball / Mega Millions or your state lottery) before discarding a ticket. Metal prices are <strong>indicative spot quotes</strong> per troy ounce and are not a live feed &mdash; dealer buy/sell prices will differ. Gas prices are AAA averages; prices at your local station will vary by state and station. Nothing on this site is financial, investment or tax advice. This site does not sell tickets and is not affiliated with Powerball, Mega Millions, or AAA.</p>
+<p>Play responsibly. You must be 18+ (21+ in some states) to play the lottery. If gambling stops being fun, call or text 1-800-GAMBLER in the US.</p>
+<p class="copyright">&copy; 2026 NumberBuzz USA. All rights reserved.</p>
+</footer>
+</div>
+</body>
+</html>
